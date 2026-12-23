@@ -344,6 +344,19 @@
           "Russia": 5
         },
         "traffic": 10400
+      },
+      "2026-12-23": {
+        "interest_avg": 34,
+        "regions": {
+          "US": null,
+          "EU": 4,
+          "LatAm": 10,
+          "CIS": null,
+          "Asia": 20,
+          "AfricaME": null,
+          "Russia": 100
+        },
+        "traffic": 6700
       }
     }
   },
@@ -526,6 +539,19 @@
           "Russia": null
         },
         "traffic": 28500
+      },
+      "2026-12-23": {
+        "interest_avg": 61,
+        "regions": {
+          "US": null,
+          "EU": null,
+          "LatAm": null,
+          "CIS": null,
+          "Asia": 100,
+          "AfricaME": 22,
+          "Russia": null
+        },
+        "traffic": 27900
       }
     }
   },
@@ -589,6 +615,19 @@
           "Russia": 50
         },
         "traffic": 34400
+      },
+      "2026-12-23": {
+        "interest_avg": 86,
+        "regions": {
+          "US": null,
+          "EU": 100,
+          "LatAm": 73,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 5200
       }
     }
   },
@@ -792,6 +831,19 @@
           "Russia": null
         },
         "traffic": 33500
+      },
+      "2026-12-23": {
+        "interest_avg": 41,
+        "regions": {
+          "US": null,
+          "EU": null,
+          "LatAm": 20,
+          "CIS": null,
+          "Asia": 100,
+          "AfricaME": 4,
+          "Russia": null
+        },
+        "traffic": 3100
       }
     }
   },
@@ -965,6 +1017,19 @@
           "Russia": 2
         },
         "traffic": 32100
+      },
+      "2026-12-23": {
+        "interest_avg": 100,
+        "regions": {
+          "US": 100,
+          "EU": null,
+          "LatAm": null,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 2000
       }
     }
   },
@@ -1219,6 +1284,19 @@
           "Russia": null
         },
         "traffic": 12700
+      },
+      "2026-12-23": {
+        "interest_avg": 25,
+        "regions": {
+          "US": null,
+          "EU": 23,
+          "LatAm": 2,
+          "CIS": 1,
+          "Asia": null,
+          "AfricaME": 1,
+          "Russia": 100
+        },
+        "traffic": 127000
       }
     }
   },
@@ -1450,6 +1528,19 @@
           "Russia": null
         },
         "traffic": 49600
+      },
+      "2026-12-23": {
+        "interest_avg": 22,
+        "regions": {
+          "US": 4,
+          "EU": 1,
+          "LatAm": 8,
+          "CIS": null,
+          "Asia": 100,
+          "AfricaME": 12,
+          "Russia": 4
+        },
+        "traffic": 43600
       }
     }
   },
@@ -1647,6 +1738,19 @@
           "Russia": null
         },
         "traffic": 11000
+      },
+      "2026-12-23": {
+        "interest_avg": 76,
+        "regions": {
+          "US": null,
+          "EU": 52,
+          "LatAm": null,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": 100
+        },
+        "traffic": 30500
       }
     }
   },
@@ -1987,6 +2091,19 @@
           "Russia": 50
         },
         "traffic": 8500
+      },
+      "2026-12-23": {
+        "interest_avg": 68,
+        "regions": {
+          "US": null,
+          "EU": null,
+          "LatAm": null,
+          "CIS": 35,
+          "Asia": 100,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 8500
       }
     }
   },
@@ -2087,6 +2204,19 @@
           "Russia": null
         },
         "traffic": 900
+      },
+      "2026-12-23": {
+        "interest_avg": 44,
+        "regions": {
+          "US": 68,
+          "EU": 100,
+          "LatAm": 5,
+          "CIS": null,
+          "Asia": 2,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 264400
       }
     }
   },
@@ -2133,6 +2263,19 @@
           "DE": 200
         },
         "traffic": 400
+      },
+      "2026-12-23": {
+        "interest_avg": 75,
+        "regions": {
+          "US": null,
+          "EU": 50,
+          "LatAm": 100,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 3000
       }
     }
   },
@@ -2180,6 +2323,19 @@
           "Russia": 50
         },
         "traffic": 4400
+      },
+      "2026-12-23": {
+        "interest_avg": 53,
+        "regions": {
+          "US": null,
+          "EU": 50,
+          "LatAm": 100,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": 10
+        },
+        "traffic": 1600
       }
     }
   },
@@ -2321,6 +2477,19 @@
           "Russia": 22
         },
         "traffic": null
+      },
+      "2026-12-23": {
+        "interest_avg": 100,
+        "regions": {
+          "US": null,
+          "EU": 100,
+          "LatAm": null,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 500
       }
     }
   },
@@ -2589,6 +2758,19 @@
           "Russia": null
         },
         "traffic": 20100
+      },
+      "2026-12-23": {
+        "interest_avg": 100,
+        "regions": {
+          "US": null,
+          "EU": null,
+          "LatAm": null,
+          "CIS": null,
+          "Asia": 100,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 30200
       }
     }
   },
@@ -2807,6 +2989,19 @@
           "Russia": 10
         },
         "traffic": 3400
+      },
+      "2026-12-23": {
+        "interest_avg": 41,
+        "regions": {
+          "US": null,
+          "EU": 100,
+          "LatAm": 8,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": 14
+        },
+        "traffic": 17800
       }
     }
   },
@@ -3103,6 +3298,19 @@
           "Russia": 100
         },
         "traffic": 41500
+      },
+      "2026-12-23": {
+        "interest_avg": 66,
+        "regions": {
+          "US": null,
+          "EU": 100,
+          "LatAm": 73,
+          "CIS": 67,
+          "Asia": 23,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 7900
       }
     }
   },
@@ -3229,6 +3437,19 @@
           "Russia": 6
         },
         "traffic": 26600
+      },
+      "2026-12-23": {
+        "interest_avg": 100,
+        "regions": {
+          "US": null,
+          "EU": null,
+          "LatAm": null,
+          "CIS": 100,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 50000
       }
     }
   },
@@ -3512,6 +3733,19 @@
           "Russia": 50
         },
         "traffic": 83400
+      },
+      "2026-12-23": {
+        "interest_avg": 29,
+        "regions": {
+          "US": 14,
+          "EU": 100,
+          "LatAm": 13,
+          "CIS": null,
+          "Asia": 15,
+          "AfricaME": null,
+          "Russia": 5
+        },
+        "traffic": 30700
       }
     }
   },
@@ -3913,6 +4147,19 @@
           "Russia": null
         },
         "traffic": 4400
+      },
+      "2026-12-23": {
+        "interest_avg": 100,
+        "regions": {
+          "US": null,
+          "EU": null,
+          "LatAm": null,
+          "CIS": 100,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 3200
       }
     }
   },
@@ -4208,6 +4455,19 @@
           "Russia": null
         },
         "traffic": 5000
+      },
+      "2026-12-23": {
+        "interest_avg": 100,
+        "regions": {
+          "US": null,
+          "EU": 100,
+          "LatAm": null,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 200
       }
     }
   },
@@ -4330,6 +4590,19 @@
           "Russia": null
         },
         "traffic": 30200
+      },
+      "2026-12-23": {
+        "interest_avg": 26,
+        "regions": {
+          "US": null,
+          "EU": 2,
+          "LatAm": null,
+          "CIS": 0,
+          "Asia": 2,
+          "AfricaME": null,
+          "Russia": 100
+        },
+        "traffic": 62300
       }
     }
   },
@@ -4397,6 +4670,19 @@
           "Russia": null
         },
         "traffic": 5000
+      },
+      "2026-12-23": {
+        "interest_avg": 68,
+        "regions": {
+          "US": 55,
+          "EU": 100,
+          "LatAm": null,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": 50,
+          "Russia": null
+        },
+        "traffic": 8200
       }
     }
   },
@@ -5416,6 +5702,19 @@
           "Russia": null
         },
         "traffic": 600
+      },
+      "2026-12-23": {
+        "interest_avg": 100,
+        "regions": {
+          "US": null,
+          "EU": null,
+          "LatAm": null,
+          "CIS": null,
+          "Asia": 100,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 500
       }
     }
   },
@@ -5560,6 +5859,19 @@
           "Russia": 100
         },
         "traffic": 19700
+      },
+      "2026-12-23": {
+        "interest_avg": 41,
+        "regions": {
+          "US": null,
+          "EU": 20,
+          "LatAm": 4,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": 100,
+          "Russia": null
+        },
+        "traffic": 6200
       }
     }
   },
@@ -5597,6 +5909,19 @@
           "Russia": null
         },
         "traffic": 2000
+      },
+      "2026-12-23": {
+        "interest_avg": 54,
+        "regions": {
+          "US": null,
+          "EU": 8,
+          "LatAm": null,
+          "CIS": null,
+          "Asia": 100,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 2700
       }
     }
   },
@@ -5677,6 +6002,19 @@
           "Russia": null
         },
         "traffic": 500
+      },
+      "2026-12-23": {
+        "interest_avg": 100,
+        "regions": {
+          "US": null,
+          "EU": 100,
+          "LatAm": null,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 10000
       }
     }
   },
@@ -5863,6 +6201,19 @@
           "Russia": null
         },
         "traffic": 200
+      },
+      "2026-12-23": {
+        "interest_avg": 36,
+        "regions": {
+          "US": null,
+          "EU": 5,
+          "LatAm": null,
+          "CIS": 2,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": 100
+        },
+        "traffic": 21500
       }
     }
   },
@@ -6484,6 +6835,19 @@
           "Russia": 68
         },
         "traffic": 6300
+      },
+      "2026-12-23": {
+        "interest_avg": 56,
+        "regions": {
+          "US": 100,
+          "EU": 16,
+          "LatAm": 10,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": 100
+        },
+        "traffic": 11300
       }
     }
   },
@@ -6821,6 +7185,19 @@
           "Russia": null
         },
         "traffic": 5300
+      },
+      "2026-12-23": {
+        "interest_avg": 100,
+        "regions": {
+          "US": null,
+          "EU": null,
+          "LatAm": 100,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": 100,
+          "Russia": null
+        },
+        "traffic": 400
       }
     }
   },
@@ -6892,6 +7269,19 @@
           "Russia": null
         },
         "traffic": 2700
+      },
+      "2026-12-23": {
+        "interest_avg": 100,
+        "regions": {
+          "US": null,
+          "EU": 100,
+          "LatAm": null,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 5000
       }
     }
   },
@@ -6943,6 +7333,19 @@
           "Russia": 50
         },
         "traffic": 2000
+      },
+      "2026-12-23": {
+        "interest_avg": 51,
+        "regions": {
+          "US": null,
+          "EU": null,
+          "LatAm": 100,
+          "CIS": 1,
+          "Asia": null,
+          "AfricaME": 22,
+          "Russia": 81
+        },
+        "traffic": 25100
       }
     }
   },
@@ -7302,6 +7705,19 @@
           "Russia": null
         },
         "traffic": 58800
+      },
+      "2026-12-23": {
+        "interest_avg": 26,
+        "regions": {
+          "US": 100,
+          "EU": 1,
+          "LatAm": 2,
+          "CIS": null,
+          "Asia": 0,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 206100
       }
     }
   },
@@ -7360,6 +7776,19 @@
           "Russia": null
         },
         "traffic": 2000
+      },
+      "2026-12-23": {
+        "interest_avg": 62,
+        "regions": {
+          "US": 24,
+          "EU": 100,
+          "LatAm": null,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 2600
       }
     }
   },
@@ -7897,6 +8326,19 @@
           "Russia": null
         },
         "traffic": 15700
+      },
+      "2026-12-23": {
+        "interest_avg": 28,
+        "regions": {
+          "US": 4,
+          "EU": 100,
+          "LatAm": 8,
+          "CIS": 2,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 13700
       }
     }
   },
@@ -8455,6 +8897,19 @@
           "Russia": null
         },
         "traffic": 2000
+      },
+      "2026-12-23": {
+        "interest_avg": 100,
+        "regions": {
+          "US": null,
+          "EU": 100,
+          "LatAm": null,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 200
       }
     }
   },
@@ -8474,6 +8929,120 @@
           "Russia": null
         },
         "traffic": 200
+      }
+    }
+  },
+  "claude-code-ai-coding-tool": {
+    "first_seen": "2026-12-23",
+    "status": "signal",
+    "weekly": {
+      "2026-12-23": {
+        "interest_avg": 100,
+        "regions": {
+          "US": null,
+          "EU": null,
+          "LatAm": null,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": 100
+        },
+        "traffic": 5000
+      }
+    }
+  },
+  "oppo-coloros-17-update": {
+    "first_seen": "2026-12-23",
+    "status": "signal",
+    "weekly": {
+      "2026-12-23": {
+        "interest_avg": 100,
+        "regions": {
+          "US": null,
+          "EU": null,
+          "LatAm": null,
+          "CIS": null,
+          "Asia": 100,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 5000
+      }
+    }
+  },
+  "samsung-exynos-2700-chip": {
+    "first_seen": "2026-12-23",
+    "status": "signal",
+    "weekly": {
+      "2026-12-23": {
+        "interest_avg": 75,
+        "regions": {
+          "US": null,
+          "EU": null,
+          "LatAm": 100,
+          "CIS": null,
+          "Asia": 50,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 1500
+      }
+    }
+  },
+  "waymo-robotaxi-service": {
+    "first_seen": "2026-12-23",
+    "status": "signal",
+    "weekly": {
+      "2026-12-23": {
+        "interest_avg": 100,
+        "regions": {
+          "US": null,
+          "EU": 100,
+          "LatAm": null,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 1000
+      }
+    }
+  },
+  "nscale-ai-cloud-company": {
+    "first_seen": "2026-12-23",
+    "status": "signal",
+    "weekly": {
+      "2026-12-23": {
+        "interest_avg": 100,
+        "regions": {
+          "US": null,
+          "EU": 100,
+          "LatAm": null,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 1000
+      }
+    }
+  },
+  "gpt-6-2-model": {
+    "first_seen": "2026-12-23",
+    "status": "signal",
+    "weekly": {
+      "2026-12-23": {
+        "interest_avg": 100,
+        "regions": {
+          "US": null,
+          "EU": 100,
+          "LatAm": null,
+          "CIS": null,
+          "Asia": null,
+          "AfricaME": null,
+          "Russia": null
+        },
+        "traffic": 100
       }
     }
   }
